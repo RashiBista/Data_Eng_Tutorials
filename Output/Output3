@@ -1,0 +1,6 @@
+"ride_id","driver_name","pickup_city","dropoff_city","fare_amount","rating","ride_status","requested_at"
+70,"Ram Sharma","Bhaktapur","Chitwan",1243.40,NULL,"completed","2025-01-19 09:37:00"
+15,"Aarav Thapa","Kathmandu","Chitwan",1237.69,3.8,"completed","2025-01-26 12:00:00"
+46,"Sita Rai","Bhaktapur","Chitwan",1212.93,4.9,"completed","2025-01-30 09:32:00"
+91,"Sita Rai","Bhaktapur","Pokhara",1209.95,NULL,"completed","2025-01-20 19:11:00"
+39,"Mina Gurung","Bhaktapur","Biratnagar",1208.33,4.3,"completed","2025-01-04 23:02:00"
