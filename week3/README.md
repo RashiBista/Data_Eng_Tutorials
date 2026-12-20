@@ -19,7 +19,7 @@ This week covers Python fundamentals (lists, dictionaries, functions, conditiona
 
 All four assignment questions, with their code and outputs, are in one notebook:
 
-📓 [assignment_que.ipynb](codes/assignment_que.ipynb)
+ [assignment_que.ipynb](codes/assignment_que.ipynb)
 
 ## Simple Ride-Booking Simulator
 
