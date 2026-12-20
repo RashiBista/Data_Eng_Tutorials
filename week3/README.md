@@ -2,23 +2,6 @@
 
 This week covers Python fundamentals (lists, dictionaries, functions, conditionals, loops), connecting Python to PostgreSQL with `psycopg2`, and basic SQL query optimization using indexes and `EXPLAIN`.
 
-## Folder Structure
-
-```
-week3/
-├── README.md
-├── codes/
-│   ├── list.py               # Q1 – List operations on cities
-│   ├── dict.py               # Q2 – Employee details using a dictionary
-│   ├── avg_function.py       # Q3 – calculate_average() function
-│   ├── fare_amt.py           # Q4 – calculate_fare() based on distance
-│   ├── ride_booking.py       # Simple ride-booking simulation
-│   ├── db_conn_test.py       # PostgreSQL connection test with psycopg2
-│   ├── week3_opt.sql         # Indexing and EXPLAIN / EXPLAIN ANALYZE
-│   └── assignment_que.ipynb  # Notebook with every question and its output
-└── images/
-    └── output_for_ride_booking.jpg
-```
 
 ## Programs
 
