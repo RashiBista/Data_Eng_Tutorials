@@ -27,7 +27,7 @@ These rules come from the case study, and each one corresponds to a relationship
 
 ## ER Diagram
 
-![EverJoy ER diagram](ER.drawio.png)
+![EverJoy ER diagram](er.png)
 
 ## Entities
 
